@@ -1,0 +1,1 @@
+Welcome to the ConRPG Docs. Here, we will explain how we created the game, and everything you could possibly want to know.
