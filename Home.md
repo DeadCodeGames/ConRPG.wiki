@@ -1,6 +1,6 @@
 # ConRPG
 ConRPG je plne konzolové RPG zasadené do stredoveku. 
 ## Credits
-**Vedúci tímu**: [Richard Kužela](/RichardKanshen)<br>**Vedúci developeri**: [Samuel Hájek](/SlovakTastic), [Dominik Temiak](/Zemk0)<br>
-**Developer**: [Simon Biberle](/biberlik)<br>
-**Helper developeri:** [Peter Hošták](/HostyIsDead), [Tomáš Moško](/TomoProSK)
+**Vedúci Tímu**: [Richard Kužela](/RichardKanshen)<br>**Vedúci Developeri**: [Samuel Hájek](/SlovakTastic), [Dominik Temiak](/Zemk0)<br>
+**Developer**: [Simon Biberle](/bibrlik)<br>
+**Helper Developeri:** [Peter Hošták](/HostyIsDead), [Tomáš Moško](/TomoProSK)
