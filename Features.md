@@ -1,1 +1,1 @@
-Placeholder
+ConRPG- plne konzolové RPG zasadené do stredoveku. Hlavní vedúci
