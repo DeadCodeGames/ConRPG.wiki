@@ -1,6 +1,6 @@
-ConRPG- plne konzolové RPG zasadené do stredoveku. Hlavní vedúci: Samuel Hájek, Dominik Temiak. <br>
-Dominik: Inventár a tradery.<br>
-Samo: Komplet combat system, plus spájanie rôznych _fíčuriek_ (a bug fix).
-Custom dialóg funkcie.
-
-
+# ConRPG
+ConRPG je plne konzolové RPG zasadené do stredoveku. 
+## Credits
+**Vedúci tímu**: [Richard Kužela](/RichardKanshen)<br>**Vedúci developeri**: [Samuel Hájek](/SlovakTastic), [Dominik Temiak](/Zemk0)<br>
+**Developer**: [Simon Biberle](/biberlik)<br>
+**Helper developeri:** [Peter Hošták](/HostyIsDead), [Tomáš Moško](/TomoProSK)
